@@ -1,0 +1,26 @@
+// Plain Java build for the suit rules, which need no Minecraft code.
+// This becomes a Fabric Loom build once the mod is built against the game.
+plugins {
+    id 'java'
+}
+
+group = 'dev.marvel'
+version = '0.1.0'
+
+java {
+    toolchain { languageVersion = JavaLanguageVersion.of(21) }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.10.2')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+test {
+    useJUnitPlatform()
+}

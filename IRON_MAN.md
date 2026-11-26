@@ -1,7 +1,14 @@
 # Iron Man suit: design
 
 A fresh start on the Iron Man suit, modelled on the earlier mod's `suit-pieces` work.
-Nothing here is built yet.
+The first armour is the **Mark III** (classic red and gold).
+
+Built so far, none of it running in the game yet:
+
+- The Mark III look: `src/main/resources/assets/marvel/textures/entity/iron_man/mark3.png`, in the
+  standard player-skin layout, with `mark3_glow.png` for the lit eyes, reactor, palms and boot jets.
+  Preview: `docs/mark3_preview.png`. Redraw with `python3 tools/mark3_texture.py`.
+- The suit rules in `dev.marvel.iron` (pieces, powers per piece, reactor power), with tests: `./gradlew test`.
 
 ## What carries over from the old mod
 
@@ -66,6 +73,5 @@ Only **H** is confirmed from the old mod. The rest are suggestions.
 
 ## Open decisions
 
-- **Which armour first:** Mark III (classic red and gold) is the suggested start. The old mod had the Mark I, Mark XLII, Mark L and the Hulkbuster.
 - **Minecraft version:** should match the old mod so this can merge into it later. Not known from here.
 - **Building:** this cloud session can't compile a Fabric mod, because the Fabric and Mojang download servers are blocked. Code written here is untested until built on the PC.
